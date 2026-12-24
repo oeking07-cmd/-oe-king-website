@@ -1,0 +1,100 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <title>O.E KING - Official Website</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <header>
+    <h1>👑 O.E KING</h1>
+    <p>Motivational Creator | Dream Chaser | Future Millionaire</p>
+    <button onclick="showQuote()">Give Me Motivation</button>
+    <p id="quote"></p>
+  </header>
+
+  <section>
+    <h2>About Me</h2>
+    <p>My name is O.E KING. I'm a young, focused and ambitious creator from Lagos, Nigeria. I believe nobody is coming to save you, you have to save yourself, believe in yourself, and work for the life you want.</p>
+    <p>I'm not perfect, I'm still learning every day. I just started learning how to build websites, and this is proof that if you start small and stay consistent, you will grow.</p>
+    <p>My mindset is simple: No excuses. No giving up. Sharp focus every day.</p>
+  </section>
+
+  <section>
+    <h2>My Job</h2>
+    <p><b>Job Title:</b> Motivational Content Creator</p>
+    <p>I run a Motivation channel where I post videos and messages to inspire people who feel like quitting. My job is to remind people of their power, push them to work hard, and help them stay positive even when life is hard.</p>
+    <p>Every day I plan content, record, edit, post, and reply to my community. It's not just posting videos, it's building a movement of people who refuse to give up.</p>
+  </section>
+
+  <section>
+    <h2>What I Do</h2>
+    <p>🔥 Create motivational videos</p>
+    <p>💻 Learn web development and tech skills</p>
+    <p>📈 Build my personal brand as O.E KING</p>
+    <p>🧠 Study success, money, and mindset</p>
+    <p>🎯 Set goals and chase them daily</p>
+  </section>
+
+  <section>
+    <h2>My Skills</h2>
+    <p>Content Creation - 80%</p>
+    <div class="bar"><div style="width:80%"></div></div>
+    <p>Video Editing - 70%</p>
+    <div class="bar"><div style="width:70%"></div></div>
+    <p>Web Development - 40% and growing</p>
+    <div class="bar"><div style="width:40%"></div></div>
+    <p>Public Speaking / Motivation - 90%</p>
+    <div class="bar"><div style="width:90%"></div></div>
+  </section>
+
+  <section>
+    <h2>My Daily Routine</h2>
+    <p><b>Morning:</b> Wake up, pray, plan my day, check my goals</p>
+    <p><b>Afternoon:</b> Create content, learn new skills, work on my channel</p>
+    <p><b>Evening:</b> Edit videos, post, engage with followers</p>
+    <p><b>Night:</b> Reflect, write tomorrow's plan, rest and recharge</p>
+  </section>
+
+  <section>
+    <h2>My Goals</h2>
+    <p>1. Grow my Motivation channel to 100k followers</p>
+    <p>2. Become a professional web developer</p>
+    <p>3. Build my own business and brand</p>
+    <p>4. Travel the world and inspire people live</p>
+    <p>5. Make my family proud and retire them</p>
+  </section>
+
+  <section>
+    <h2>My Favourite Quotes</h2>
+    <p>"Believe in yourself, even when nobody else does."</p>
+    <p>"Discipline will take you where motivation can't."</p>
+    <p>"Sharp focus. No distractions. Just results."</p>
+  </section>
+
+  <footer>
+    <p>© 2026 O.E KING. All Rights Reserved.</p>
+    <p>Stay Motivated. Stay Sharp. Stay King. 👑</p>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>body { background:#0a0a0a; color:white; font-family:Arial; margin:0; }
+header { text-align:center; padding:60px 20px; background:linear-gradient(135deg, black, #3a2d00); border-bottom:3px solid gold; }
+h1 { color:gold; font-size:55px; margin:0; }
+h2 { color:gold; border-bottom:1px solid #333; padding-bottom:10px; }
+section { max-width:800px; margin:30px auto; background:#151515; padding:25px; border-radius:15px; line-height:1.7; }
+button { background:gold; border:none; padding:12px 25px; border-radius:30px; font-weight:bold; cursor:pointer; }
+#quote { color:gold; font-weight:bold; margin-top:20px; }
+.bar { background:#333; height:12px; border-radius:10px; overflow:hidden; margin-bottom:15px; }
+.bar div { background:gold; height:100%; }
+footer { text-align:center; padding:30px; color:#aaa; }const quotes = [
+  "O.E KING says: Don't quit, your time is coming!",
+  "Sharp! Focus today, shine tomorrow.",
+  "You are a KING, act like one. No excuses!",
+  "Small steps every day beat big talk."
+];
+function showQuote() {
+  const random = Math.floor(Math.random() * quotes.length);
+  document.getElementById("quote").innerText = quotes[random];
+}
